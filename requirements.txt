@@ -1,0 +1,29 @@
+# Core
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.0
+
+# NLP
+nltk==3.8.1
+spacy==3.7.5
+gensim==4.3.2
+regex==2024.5.15
+
+# Deep Learning
+tensorflow==2.16.1
+keras==3.3.3
+torch==2.3.1
+torchvision==0.18.1
+
+# Text Vectorization / Embeddings
+transformers==4.41.2
+sentencepiece==0.2.0
+
+# Visualization
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Data Handling
+tqdm==4.66.4
+joblib==1.4.2
+
