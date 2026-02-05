@@ -1,4 +1,5 @@
 📰 Fake News Detection using DNN & NLP
+
 📌 Project Overview
 
 This project implements a Fake News Detection system using Natural Language Processing (NLP) and a Deep Neural Network (DNN).
@@ -71,4 +72,5 @@ Deploy as web app
 
 FakeNewsNet Dataset
 TensorFlow Documentation
+
 Scikit-learn Documentation
